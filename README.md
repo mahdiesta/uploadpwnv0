@@ -16,7 +16,7 @@ response, and verify RCE with a nonce-wrapped probe — no false positives.
 ## Install
 
 ```bash
-git clone https://github.com/xl337x/uploadpwn.git
+git clone https://github.com/mahdiesta/uploadpwn.git
 cd uploadpwn
 pip install -r requirements.txt
 ```
